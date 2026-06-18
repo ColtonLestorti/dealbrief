@@ -1,0 +1,178 @@
+{
+  "date": "2025-06-19",
+  "edition": 48,
+  "lens": "Sponsors are accelerating sign-and-close timelines ahead of Q3 rate uncertainty — advisory mandates are moving faster than any point this year.",
+  "ticker": [
+    { "label": "S&P 500", "value": "5,892", "change": "+0.43%", "positive": true },
+    { "label": "NASDAQ", "value": "19,204", "change": "-0.21%", "positive": false },
+    { "label": "DOW", "value": "42,180", "change": "+0.31%", "positive": true },
+    { "label": "10Y", "value": "4.32%", "change": "+4bps", "positive": false },
+    { "label": "VIX", "value": "14.8", "change": "-0.6%", "positive": true },
+    { "label": "M&A Vol", "value": "$847B YTD", "change": "+12% vs LY", "positive": true },
+    { "label": "GS", "value": "$512", "change": "+1.2%", "positive": true },
+    { "label": "MS", "value": "$118", "change": "-0.3%", "positive": false },
+    { "label": "JPM", "value": "$201", "change": "+0.8%", "positive": true },
+    { "label": "EVR", "value": "$198", "change": "+2.1%", "positive": true },
+    { "label": "LAZ", "value": "$52", "change": "-0.4%", "positive": false }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "category": "MACRO",
+      "urgency": "HIGH",
+      "headline": "Fed signals extended pause — M&A deal timelines under pressure",
+      "why_it_matters": "Sponsors are accelerating sign-and-close timelines ahead of Q3 uncertainty. Advisors running live processes are compressing diligence windows — directly increasing demand for fast, secure data room deployment.",
+      "suggested_action": "Ask advisory clients whether rate uncertainty is compressing their diligence windows and whether their current data room setup can support an accelerated timeline.",
+      "deal_clock": [
+        { "date": "Jun 18", "event": "Fed statement released — rates held" },
+        { "date": "Jun 19", "event": "Markets pricing in extended hold through Q3" }
+      ],
+      "source": "WSJ",
+      "source_url": "https://wsj.com",
+      "tags": ["leveraged-finance", "pe-sponsors"]
+    },
+    {
+      "id": "s2",
+      "category": "M&A",
+      "urgency": "HIGH",
+      "headline": "Evercore advises Horizon Pharma on $2.1B cross-border sale to Novartis",
+      "why_it_matters": "Large sell-side mandates generate parallel buy-side pipeline. Evercore's HC team is actively pitching new mandates this quarter — and a completed process means a freshly freed-up team ready for the next one.",
+      "suggested_action": "Reference the Horizon deal and ask if their HC team has any parallel processes opening where faster data room deployment would help compress the timeline.",
+      "deal_clock": [
+        { "date": "Jun 17", "event": "Deal announced" },
+        { "date": "Jun 19", "event": "Diligence process expected to open" },
+        { "date": "Q3 2025", "event": "Expected close" }
+      ],
+      "source": "Bloomberg",
+      "source_url": "https://bloomberg.com",
+      "tags": ["healthcare", "cross-border"],
+      "bank": "Evercore"
+    },
+    {
+      "id": "s3",
+      "category": "DEALS",
+      "urgency": "MEDIUM",
+      "headline": "Apollo closes $4B healthcare fund, begins active deployment",
+      "why_it_matters": "A newly closed fund entering deployment means active deal sourcing and diligence across their portfolio. Apollo HC will be running multiple parallel processes — each needing a secure data environment.",
+      "suggested_action": "Connect with Apollo HC deal teams before their pipeline fills. Position around multi-deal deployment speed rather than single transaction cost.",
+      "deal_clock": [
+        { "date": "Jun 15", "event": "Fund final close at $4B" },
+        { "date": "Jun 19", "event": "Deployment phase begins" }
+      ],
+      "source": "PE Wire",
+      "source_url": "https://privateequitywire.co.uk",
+      "tags": ["healthcare", "pe-sponsors"]
+    },
+    {
+      "id": "s4",
+      "category": "BANKING",
+      "urgency": "MEDIUM",
+      "headline": "Goldman Sachs hires three senior healthcare bankers from Morgan Stanley",
+      "why_it_matters": "Talent movement at this level signals a strategic push to grow GS's HC franchise. New team buildout means new client relationships, new pitches, and new process activity in the near term.",
+      "suggested_action": "Reach out to GS HC coverage before the new team is fully embedded. Introductory conversations are easiest in the first 90 days of a new hire's tenure.",
+      "deal_clock": [
+        { "date": "Jun 18", "event": "Hiring announcement confirmed" }
+      ],
+      "source": "Financial Times",
+      "source_url": "https://ft.com",
+      "tags": ["healthcare"],
+      "bank": "Goldman Sachs"
+    },
+    {
+      "id": "s5",
+      "category": "REGULATORY",
+      "urgency": "LOW",
+      "headline": "SEC proposes updated disclosure rules for M&A advisory fee transparency",
+      "why_it_matters": "If adopted, new disclosure standards will increase LP scrutiny of advisory fee structures. Advisors will need cleaner documentation trails through the diligence process.",
+      "suggested_action": "Use as a conversation starter with compliance-focused clients — position Intralinks as part of the documentation and audit trail solution.",
+      "deal_clock": [
+        { "date": "Jun 16", "event": "SEC proposal published" },
+        { "date": "Sep 2025", "event": "Comment period closes" }
+      ],
+      "source": "Reuters",
+      "source_url": "https://reuters.com",
+      "tags": ["regulatory"]
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "o1",
+      "bank": "Evercore",
+      "sector": "Healthcare",
+      "urgency": "HOT",
+      "headline": "Advised on $2.1B Horizon Pharma sell-side mandate",
+      "why_it_matters": "Evercore's HC franchise just ran a high-profile cross-border process. Large sell-side completions signal an active buy-side pipeline. Their HC team is pitching the next mandate now.",
+      "deal_clock": [
+        { "date": "Jun 17", "event": "Deal announced" },
+        { "date": "Jun 19", "event": "Diligence process opens" }
+      ],
+      "outreach_idea": "Reference the Horizon deal and ask if their HC team is running parallel processes where faster data room deployment would help compress their timeline.",
+      "outreach_draft": {
+        "subject": "Horizon Pharma process — accelerating your next mandate",
+        "body": "Congratulations on the Horizon Pharma announcement. A $2.1B cross-border process is a strong signal that your HC team is actively building cross-border buy-side pipeline this quarter.\n\nThe reason I'm reaching out now: large sell-side processes generate parallel buy-side activity quickly. If your team is running or pitching concurrent mandates, the question is whether your current data room setup can support compressed diligence timelines.\n\nOne question: are any of your current processes working on tighter-than-usual timelines given the rate environment?\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      }
+    },
+    {
+      "id": "o2",
+      "bank": "Goldman Sachs",
+      "sector": "Healthcare",
+      "urgency": "WARM",
+      "headline": "Hired three senior HC bankers — building out healthcare franchise",
+      "why_it_matters": "New senior hires in HC mean Goldman is aggressively pitching new mandates. A team buildout at this scale typically generates 6–10 new process pitches within 90 days.",
+      "deal_clock": [
+        { "date": "Jun 18", "event": "Hiring confirmed" },
+        { "date": "Q3 2025", "event": "New team fully embedded" }
+      ],
+      "outreach_idea": "Reach out to GS HC coverage now, before the new team is fully embedded. First 90 days of a new hire's tenure is the easiest time for introductory conversations.",
+      "outreach_draft": {
+        "subject": "Congrats on the HC team expansion — quick question",
+        "body": "Noticed the announcement about your new healthcare hires this week — bringing on three senior bankers from Morgan Stanley is a meaningful build-out signal.\n\nNew team formations are usually the moment when process infrastructure gets revisited. If the expanded HC franchise is pitching new mandates this quarter, I'd welcome a brief conversation about how Intralinks can support faster diligence deployment on those processes.\n\nWorth 15 minutes in the next few weeks?\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      }
+    },
+    {
+      "id": "o3",
+      "bank": "Lazard",
+      "sector": "Cross-Border M&A",
+      "urgency": "WARM",
+      "headline": "Advising on European industrials mandate — first US roadshow underway",
+      "why_it_matters": "Cross-border processes are Intralinks' strongest use case. Lazard running a European industrials mandate with a US roadshow means dual jurisdiction diligence — the most complex data room configuration.",
+      "deal_clock": [
+        { "date": "Jun 14", "event": "Mandate awarded" },
+        { "date": "Jun 19", "event": "US roadshow begins" },
+        { "date": "Aug 2025", "event": "Expected LOI deadline" }
+      ],
+      "outreach_idea": "Lead with cross-border diligence complexity — dual jurisdiction processes are where Intralinks differentiates most clearly against competitors.",
+      "outreach_draft": {
+        "subject": "Cross-border diligence on the industrials mandate",
+        "body": "Congrats on the European industrials mandate — a dual-jurisdiction process with a US roadshow is exactly the kind of transaction where the data room setup can either accelerate or slow the timeline.\n\nCross-border deals with US and European buyer pools require configuring permissions, redaction, and access controls across two regulatory environments simultaneously. That's where we see the clearest differentiation for advisors.\n\nIf the team hasn't locked in the data room for this process yet, I'd welcome a quick conversation.\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      }
+    }
+  ],
+  "market_snapshot": {
+    "indices": [
+      { "label": "S&P 500", "value": "5,892", "change": "+0.43%", "positive": true },
+      { "label": "10Y Treasury", "value": "4.32%", "change": "+4bps", "positive": false },
+      { "label": "M&A Volume YTD", "value": "$847B", "change": "+12% vs LY", "positive": true }
+    ],
+    "bank_stocks": [
+      { "ticker": "GS", "price": "$512", "change": "+1.2%", "positive": true },
+      { "ticker": "MS", "price": "$118", "change": "-0.3%", "positive": false },
+      { "ticker": "JPM", "price": "$201", "change": "+0.8%", "positive": true },
+      { "ticker": "EVR", "price": "$198", "change": "+2.1%", "positive": true },
+      { "ticker": "LAZ", "price": "$52", "change": "-0.4%", "positive": false },
+      { "ticker": "MOE", "price": "$87", "change": "+0.5%", "positive": true }
+    ],
+    "macro_note": "Fed holding rates through Q3. Credit spreads widening slightly. Cross-border M&A activity outpacing domestic YTD by 12 percentage points."
+  },
+  "talking_point": {
+    "quote": "With sponsors accelerating timelines ahead of Q3, how is your team managing diligence windows on live processes?",
+    "use_with": "PE-backed advisory clients running live processes",
+    "context": "Rate uncertainty is the macro story — but the real opportunity is in compressed timelines. This question opens a conversation about infrastructure, not market outlook."
+  },
+  "archive": [
+    { "date": "Jun 18, 2025", "edition": 47, "file": "2025-06-18.json" },
+    { "date": "Jun 17, 2025", "edition": 46, "file": "2025-06-17.json" },
+    { "date": "Jun 16, 2025", "edition": 45, "file": "2025-06-16.json" },
+    { "date": "Jun 15, 2025", "edition": 44, "file": "2025-06-15.json" }
+  ]
+}

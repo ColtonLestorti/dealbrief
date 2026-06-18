@@ -1,0 +1,159 @@
+{
+  "resources": [
+    {
+      "id": "r1",
+      "title": "Competitive Battlecards",
+      "icon": "🗂",
+      "description": "Side-by-side positioning against Datasite, Donnelley Financial, and Venue. Updated Q2 2025.",
+      "items": [
+        {
+          "id": "r1-1",
+          "title": "Intralinks vs. Datasite",
+          "type": "PDF",
+          "url": "#",
+          "updated": "Q2 2025"
+        },
+        {
+          "id": "r1-2",
+          "title": "Intralinks vs. Donnelley Financial",
+          "type": "PDF",
+          "url": "#",
+          "updated": "Q2 2025"
+        },
+        {
+          "id": "r1-3",
+          "title": "Intralinks vs. Venue (SS&C internal)",
+          "type": "PDF",
+          "url": "#",
+          "updated": "Q1 2025"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "Cold Email Templates",
+      "icon": "✉",
+      "description": "Ready-to-use first-outreach templates organized by deal type and bank tier.",
+      "items": [
+        {
+          "id": "r2-1",
+          "title": "Elite Boutique — M&A First Outreach",
+          "type": "Template",
+          "url": "#"
+        },
+        {
+          "id": "r2-2",
+          "title": "Bulge Bracket — Leveraged Finance",
+          "type": "Template",
+          "url": "#"
+        },
+        {
+          "id": "r2-3",
+          "title": "Middle Market — Sell-Side Process",
+          "type": "Template",
+          "url": "#"
+        },
+        {
+          "id": "r2-4",
+          "title": "Restructuring Engagement Outreach",
+          "type": "Template",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "title": "Discovery Questions",
+      "icon": "💬",
+      "description": "Questions that open deals, not just conversations. Organized by deal stage and buyer type.",
+      "items": [
+        {
+          "id": "r3-1",
+          "title": "Sell-Side Process Discovery",
+          "type": "Guide",
+          "url": "#"
+        },
+        {
+          "id": "r3-2",
+          "title": "Buy-Side Diligence Questions",
+          "type": "Guide",
+          "url": "#"
+        },
+        {
+          "id": "r3-3",
+          "title": "Restructuring & Distressed Questions",
+          "type": "Guide",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "id": "r4",
+      "title": "Sales Playbooks",
+      "icon": "📋",
+      "description": "Full playbooks by bank type and deal stage. Includes objection handling and competitive positioning.",
+      "items": [
+        {
+          "id": "r4-1",
+          "title": "Elite Boutique Playbook",
+          "type": "Playbook",
+          "url": "#"
+        },
+        {
+          "id": "r4-2",
+          "title": "Bulge Bracket Playbook",
+          "type": "Playbook",
+          "url": "#"
+        },
+        {
+          "id": "r4-3",
+          "title": "Middle Market Playbook",
+          "type": "Playbook",
+          "url": "#"
+        },
+        {
+          "id": "r4-4",
+          "title": "Restructuring Specialist Playbook",
+          "type": "Playbook",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "id": "r5",
+      "title": "Industry Reports",
+      "icon": "📊",
+      "description": "Q2 M&A outlook, FIG trends, PE fundraising data, and cross-border activity reports.",
+      "items": [
+        {
+          "id": "r5-1",
+          "title": "Q2 2025 M&A Advisory Outlook",
+          "type": "Report",
+          "url": "#",
+          "updated": "Jun 2025"
+        },
+        {
+          "id": "r5-2",
+          "title": "PE Fundraising & Deployment Trends",
+          "type": "Report",
+          "url": "#",
+          "updated": "Jun 2025"
+        },
+        {
+          "id": "r5-3",
+          "title": "Cross-Border M&A Activity Report",
+          "type": "Report",
+          "url": "#",
+          "updated": "May 2025"
+        },
+        {
+          "id": "r5-4",
+          "title": "FIG M&A: Regional Bank Consolidation",
+          "type": "Report",
+          "url": "#",
+          "updated": "Apr 2025"
+        }
+      ]
+    }
+  ]
+}

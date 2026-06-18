@@ -1,0 +1,138 @@
+{
+  "deals": [
+    {
+      "id": "d1",
+      "company": "Horizon Pharma",
+      "buyer": "Novartis AG",
+      "seller": "Horizon Therapeutics",
+      "advisor": "Evercore",
+      "advisor_role": "Sell-side",
+      "sector": "Healthcare",
+      "size": "$2.1B",
+      "stage": "Announced",
+      "announced": "2025-06-17",
+      "why_it_matters": "Cross-border pharma process with Evercore running sell-side. Diligence process expected to open this week — dual-jurisdiction requirements create complex data room needs.",
+      "deal_clock": [
+        { "date": "Jun 17", "event": "Deal announced" },
+        { "date": "Jun 19", "event": "Diligence process opens" },
+        { "date": "Q3 2025", "event": "Expected close" }
+      ],
+      "outreach_draft": {
+        "subject": "Horizon Pharma process — accelerating your next mandate",
+        "body": "Congratulations on the Horizon Pharma announcement. A $2.1B cross-border process is a strong signal that your HC team is actively building buy-side pipeline this quarter.\n\nLarge sell-side processes generate parallel buy-side activity quickly. If your team is running or pitching concurrent mandates, the question is whether your current data room setup can support compressed diligence timelines.\n\nOne question: are any of your current processes working on tighter-than-usual timelines given the rate environment?\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      },
+      "tags": ["healthcare", "cross-border", "evercore"]
+    },
+    {
+      "id": "d2",
+      "company": "TechCo Inc.",
+      "buyer": "TBD",
+      "seller": "Private",
+      "advisor": "Goldman Sachs",
+      "advisor_role": "Buy-side",
+      "sector": "Technology",
+      "size": "$850M",
+      "stage": "Rumored",
+      "announced": "2025-06-10",
+      "why_it_matters": "Goldman is running buy-side on a mid-market tech target. Early-stage rumors mean the process is in early diligence — prime time to get in front of the deal team.",
+      "deal_clock": [
+        { "date": "Jun 10", "event": "Process rumored" },
+        { "date": "TBD", "event": "Expected launch" }
+      ],
+      "outreach_draft": {
+        "subject": "TechCo — early diligence support",
+        "body": "Heard the GS tech team may be running a buy-side process in the mid-market software space this quarter.\n\nEarly diligence is the best time to set up a data room template — before the speed pressure kicks in. Happy to walk through how other Goldman tech deal teams have structured their diligence workflow for processes in this size range.\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      },
+      "tags": ["technology", "goldman-sachs"]
+    },
+    {
+      "id": "d3",
+      "company": "IndustrialCo Holdings",
+      "buyer": "PE Sponsor (TBD)",
+      "seller": "IndustrialCo",
+      "advisor": "JPMorgan",
+      "advisor_role": "LBO Financing",
+      "sector": "Industrials",
+      "size": "$3.2B",
+      "stage": "Financing committed",
+      "announced": "2025-06-16",
+      "why_it_matters": "JPMorgan committed $3.2B in LBO financing. Lender diligence requires fast, permissioned access for 20+ lenders simultaneously — a high-complexity data room use case.",
+      "deal_clock": [
+        { "date": "Jun 16", "event": "Commitment papers signed" },
+        { "date": "Jun 30", "event": "Expected close" }
+      ],
+      "outreach_draft": {
+        "subject": "IndustrialCo LBO — lender diligence data room",
+        "body": "Congratulations on the IndustrialCo commitment. A $3.2B LBO financing means lender diligence across a large creditor group on a compressed timeline.\n\nLender diligence at this scale typically involves 15–20+ lenders needing simultaneous access with differentiated permissions. That's where Intralinks' access control setup saves the deal team significant time.\n\nWorth a quick conversation before the lender group is assembled?\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      },
+      "tags": ["industrials", "jpmorgan", "lbo"]
+    },
+    {
+      "id": "d4",
+      "company": "DataInfra Corp",
+      "buyer": "TBD",
+      "seller": "DataInfra Corp",
+      "advisor": "Morgan Stanley",
+      "advisor_role": "Sell-side",
+      "sector": "Technology",
+      "size": "$1.4B",
+      "stage": "Active",
+      "announced": "2025-06-15",
+      "why_it_matters": "Tech carve-outs are documentation-intensive. IP separation and multiple buyer pools create significant data room complexity.",
+      "deal_clock": [
+        { "date": "Jun 15", "event": "Process launched" },
+        { "date": "Aug 2025", "event": "Expected LOI deadline" }
+      ],
+      "outreach_draft": {
+        "subject": "DataInfra carve-out — managing IP and buyer pool complexity",
+        "body": "Noticed Morgan Stanley launched the DataInfra carve-out process this week.\n\nCarve-outs are the most complex data room configurations we see — IP separation, clean team protocols, and multiple buyer pools needing different access levels simultaneously. Happy to walk through how we've structured similar tech carve-out data rooms for other MS deal teams.\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      },
+      "tags": ["technology", "morgan-stanley", "carve-out"]
+    },
+    {
+      "id": "d5",
+      "company": "EuroIndustrial AG",
+      "buyer": "TBD",
+      "seller": "EuroIndustrial AG",
+      "advisor": "Lazard",
+      "advisor_role": "Sell-side",
+      "sector": "Industrials",
+      "size": "€1.8B",
+      "stage": "Active",
+      "announced": "2025-06-14",
+      "why_it_matters": "Cross-border European process with US roadshow. Dual-jurisdiction diligence is the highest-complexity data room use case and Intralinks' clearest differentiator.",
+      "deal_clock": [
+        { "date": "Jun 14", "event": "Mandate awarded" },
+        { "date": "Jun 19", "event": "US roadshow begins" },
+        { "date": "Aug 2025", "event": "Expected LOI deadline" }
+      ],
+      "outreach_draft": {
+        "subject": "EuroIndustrial — cross-border diligence setup",
+        "body": "Noticed the Lazard team is running the EuroIndustrial mandate with a US roadshow starting this week.\n\nDual-jurisdiction processes require configuring permissions, redaction, and access controls across two regulatory environments simultaneously. That's the most complex data room setup we see — and where we differentiate most clearly against alternatives.\n\nIf the team hasn't locked the data room for this process yet, I'd welcome a quick conversation.\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      },
+      "tags": ["industrials", "lazard", "cross-border"]
+    },
+    {
+      "id": "d6",
+      "company": "RetailCo Holdings",
+      "buyer": "N/A",
+      "seller": "RetailCo Holdings",
+      "advisor": "Moelis",
+      "advisor_role": "Restructuring advisor",
+      "sector": "Consumer",
+      "size": "$600M",
+      "stage": "Active",
+      "announced": "2025-06-12",
+      "why_it_matters": "Multi-creditor restructuring with tiered access requirements. Granular permission control across creditor classes is where Intralinks differentiates in restructuring processes.",
+      "deal_clock": [
+        { "date": "Jun 12", "event": "Engagement announced" },
+        { "date": "TBD", "event": "Creditor diligence opens" }
+      ],
+      "outreach_draft": {
+        "subject": "RetailCo restructuring — multi-creditor diligence",
+        "body": "Noticed the Moelis team is advising on the RetailCo restructuring.\n\nMulti-creditor restructurings are one of our most complex use cases — different creditor classes need different document access, and the audit trail on who saw what becomes critical if there's litigation later.\n\nHappy to walk through how we've structured data rooms for similar Moelis restructuring engagements.\n\nBest,\n[Your Name]\nIntralinks · SS&C Technologies"
+      },
+      "tags": ["consumer", "moelis", "restructuring"]
+    }
+  ]
+}
