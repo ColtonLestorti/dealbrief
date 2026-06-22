@@ -1,0 +1,780 @@
+{
+  "banks": [
+    {
+      "id": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "ticker": "GS",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Equity Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [
+        {
+          "id": "gs-n1",
+          "category": "BANKING",
+          "urgency": "MEDIUM",
+          "headline": "Goldman hires three senior healthcare bankers from Morgan Stanley",
+          "why_it_matters": "New senior hires signal an aggressive push to grow GS's healthcare franchise. New team buildout means new client relationships and new process activity within 90 days.",
+          "suggested_action": "Reach out to GS HC coverage before the new team is fully embedded. First 90 days is the easiest window for introductory conversations.",
+          "deal_clock": [
+            {
+              "date": "Jun 18",
+              "event": "Hiring announcement confirmed"
+            }
+          ],
+          "source": "FT",
+          "source_url": "https://ft.com",
+          "date": "2025-06-18"
+        }
+      ],
+      "deals": [
+        {
+          "id": "gs-d1",
+          "company": "TechCo Inc.",
+          "role": "Buy-side advisor",
+          "size": "$850M",
+          "sector": "Technology",
+          "stage": "Rumored",
+          "announced": "2025-06-10"
+        }
+      ],
+      "talking_points": [
+        {
+          "id": "gs-tp1",
+          "text": "Goldman's HC franchise just expanded with three senior hires from Morgan Stanley. That team is actively pitching new mandates — worth connecting before their pipeline fills.",
+          "use_with": "GS coverage and HC deal teams"
+        }
+      ]
+    },
+    {
+      "id": "morgan-stanley",
+      "name": "Morgan Stanley",
+      "ticker": "MS",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "IPO Advisory",
+        "Restructuring"
+      ],
+      "news": [
+        {
+          "id": "ms-n1",
+          "category": "M&A",
+          "urgency": "MEDIUM",
+          "headline": "Morgan Stanley advising on $1.4B tech infrastructure carve-out",
+          "why_it_matters": "Carve-outs are documentation-intensive. Multiple buyer pools and complex IP separation create significant data room complexity.",
+          "suggested_action": "Connect with MS tech coverage — carve-outs are a strong Intralinks use case given IP and data separation requirements.",
+          "deal_clock": [
+            {
+              "date": "Jun 15",
+              "event": "Process launched"
+            }
+          ],
+          "source": "Bloomberg",
+          "source_url": "https://bloomberg.com",
+          "date": "2025-06-15"
+        }
+      ],
+      "deals": [
+        {
+          "id": "ms-d1",
+          "company": "DataInfra Corp",
+          "role": "Sell-side advisor",
+          "size": "$1.4B",
+          "sector": "Technology",
+          "stage": "Active",
+          "announced": "2025-06-15"
+        }
+      ],
+      "talking_points": [
+        {
+          "id": "ms-tp1",
+          "text": "Morgan Stanley is running a complex tech carve-out right now. Carve-out processes involve multiple buyer pools and IP separation — exactly where Intralinks' permission controls differentiate.",
+          "use_with": "MS tech and TMT coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "jpmorgan",
+      "name": "JPMorgan",
+      "ticker": "JPM",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "DCM",
+        "Leveraged Finance"
+      ],
+      "news": [
+        {
+          "id": "jpm-n1",
+          "category": "DEALS",
+          "urgency": "HIGH",
+          "headline": "JPMorgan leads $3.2B leveraged buyout financing for PE-backed industrial",
+          "why_it_matters": "A freshly financed LBO means the PE sponsor is now running full diligence. JPMorgan deal teams need efficient data room access for lender diligence across 20+ lenders.",
+          "suggested_action": "Connect with JPM leveraged finance coverage — lender diligence on large LBOs is a high-volume, time-sensitive Intralinks use case.",
+          "deal_clock": [
+            {
+              "date": "Jun 16",
+              "event": "Commitment papers signed"
+            },
+            {
+              "date": "Jun 30",
+              "event": "Expected close"
+            }
+          ],
+          "source": "WSJ",
+          "source_url": "https://wsj.com",
+          "date": "2025-06-16"
+        }
+      ],
+      "deals": [
+        {
+          "id": "jpm-d1",
+          "company": "IndustrialCo Holdings",
+          "role": "LBO financing lead",
+          "size": "$3.2B",
+          "sector": "Industrials",
+          "stage": "Financing committed",
+          "announced": "2025-06-16"
+        }
+      ],
+      "talking_points": [
+        {
+          "id": "jpm-tp1",
+          "text": "JPMorgan just committed $3.2B in LBO financing for an industrials deal. Lender diligence at this scale requires fast, permissioned access for 20+ lenders simultaneously.",
+          "use_with": "JPM leveraged finance and M&A advisory teams"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-america",
+      "name": "Bank of America",
+      "ticker": "BAC",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "bank-of-america-tp1",
+          "text": "Bank of America runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "Bank of America M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "ticker": "C",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "citi-tp1",
+          "text": "Citi runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "Citi M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "barclays",
+      "name": "Barclays",
+      "ticker": "BARC",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "barclays-tp1",
+          "text": "Barclays runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "Barclays M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "deutsche-bank",
+      "name": "Deutsche Bank",
+      "ticker": "DB",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "deutsche-bank-tp1",
+          "text": "Deutsche Bank runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "Deutsche Bank M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "ubs",
+      "name": "UBS",
+      "ticker": "UBS",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "ubs-tp1",
+          "text": "UBS runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "UBS M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "wells-fargo",
+      "name": "Wells Fargo",
+      "ticker": "WFC",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "wells-fargo-tp1",
+          "text": "Wells Fargo runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "Wells Fargo M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "rbc-capital-markets",
+      "name": "RBC Capital Markets",
+      "ticker": "RY",
+      "type": "Bulge Bracket",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Capital Markets",
+        "Leveraged Finance"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "rbc-capital-markets-tp1",
+          "text": "RBC Capital Markets runs a high volume of simultaneous global processes — data room operational efficiency is a direct cost-center conversation.",
+          "use_with": "RBC Capital Markets M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "evercore",
+      "name": "Evercore",
+      "ticker": "EVR",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Capital Advisory"
+      ],
+      "news": [
+        {
+          "id": "evr-n1",
+          "category": "M&A",
+          "urgency": "HIGH",
+          "headline": "Evercore advises Horizon Pharma on $2.1B cross-border sale to Novartis",
+          "why_it_matters": "Large sell-side mandates generate parallel buy-side pipeline. Evercore's HC team is actively pitching new mandates this quarter.",
+          "suggested_action": "Reference the Horizon deal and ask if their HC team is running parallel processes where faster data room deployment would help.",
+          "deal_clock": [
+            {
+              "date": "Jun 17",
+              "event": "Deal announced"
+            },
+            {
+              "date": "Jun 19",
+              "event": "Diligence process opens"
+            },
+            {
+              "date": "Q3 2025",
+              "event": "Expected close"
+            }
+          ],
+          "source": "Bloomberg",
+          "source_url": "https://bloomberg.com",
+          "date": "2025-06-17"
+        }
+      ],
+      "deals": [
+        {
+          "id": "evr-d1",
+          "company": "Horizon Pharma",
+          "role": "Sell-side advisor",
+          "size": "$2.1B",
+          "sector": "Healthcare",
+          "stage": "Announced",
+          "announced": "2025-06-17"
+        }
+      ],
+      "talking_points": [
+        {
+          "id": "evr-tp1",
+          "text": "Evercore's HC franchise just ran a $2.1B cross-border process. Ask whether they have parallel mandates opening that need fast data room deployment.",
+          "use_with": "Evercore HC coverage and advisory teams"
+        }
+      ]
+    },
+    {
+      "id": "lazard",
+      "name": "Lazard",
+      "ticker": "LAZ",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Sovereign Advisory"
+      ],
+      "news": [
+        {
+          "id": "laz-n1",
+          "category": "M&A",
+          "urgency": "MEDIUM",
+          "headline": "Lazard advising on European industrials mandate with US roadshow",
+          "why_it_matters": "Cross-border processes are Intralinks' strongest use case. Dual jurisdiction diligence requires the most complex data room configuration.",
+          "suggested_action": "Lead with cross-border diligence complexity — this is where Intralinks differentiates most clearly.",
+          "deal_clock": [
+            {
+              "date": "Jun 14",
+              "event": "Mandate awarded"
+            },
+            {
+              "date": "Jun 19",
+              "event": "US roadshow begins"
+            },
+            {
+              "date": "Aug 2025",
+              "event": "Expected LOI deadline"
+            }
+          ],
+          "source": "Reuters",
+          "source_url": "https://reuters.com",
+          "date": "2025-06-14"
+        }
+      ],
+      "deals": [
+        {
+          "id": "laz-d1",
+          "company": "EuroIndustrial AG",
+          "role": "Sell-side advisor",
+          "size": "€1.8B",
+          "sector": "Industrials",
+          "stage": "Active",
+          "announced": "2025-06-14"
+        }
+      ],
+      "talking_points": [
+        {
+          "id": "laz-tp1",
+          "text": "Lazard is running a cross-border European industrials mandate with a US roadshow — dual jurisdiction diligence is the highest-complexity data room use case.",
+          "use_with": "Lazard M&A advisory and cross-border deal teams"
+        }
+      ]
+    },
+    {
+      "id": "centerview-partners",
+      "name": "Centerview Partners",
+      "ticker": "N/A",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Strategic Advisory"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "centerview-partners-tp1",
+          "text": "Centerview Partners focuses on high-stakes advisory and restructuring mandates where controlled, auditable data room access is essential.",
+          "use_with": "Centerview Partners M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "moelis",
+      "name": "Moelis",
+      "ticker": "MC",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Capital Markets Advisory"
+      ],
+      "news": [
+        {
+          "id": "moe-n1",
+          "category": "RESTRUCTURING",
+          "urgency": "MEDIUM",
+          "headline": "Moelis advises distressed retailer on $600M debt restructuring",
+          "why_it_matters": "Restructuring processes require highly controlled, permissioned data room access. Multiple creditor classes with different access levels is a core Intralinks differentiator.",
+          "suggested_action": "Connect with Moelis restructuring team on creditor diligence complexity — restructurings need granular access controls across 10+ creditor classes.",
+          "deal_clock": [
+            {
+              "date": "Jun 12",
+              "event": "Engagement announced"
+            }
+          ],
+          "source": "Debtwire",
+          "source_url": "https://debtwire.com",
+          "date": "2025-06-12"
+        }
+      ],
+      "deals": [
+        {
+          "id": "moe-d1",
+          "company": "RetailCo Holdings",
+          "role": "Restructuring advisor",
+          "size": "$600M",
+          "sector": "Consumer",
+          "stage": "Active",
+          "announced": "2025-06-12"
+        }
+      ],
+      "talking_points": [
+        {
+          "id": "moe-tp1",
+          "text": "Moelis is running a $600M debt restructuring for a distressed retailer. Multi-creditor diligence with tiered access is where Intralinks' permission controls are most defensible.",
+          "use_with": "Moelis restructuring and special situations teams"
+        }
+      ]
+    },
+    {
+      "id": "pjt-partners",
+      "name": "PJT Partners",
+      "ticker": "PJT",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Strategic Advisory"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "pjt-partners-tp1",
+          "text": "PJT Partners focuses on high-stakes advisory and restructuring mandates where controlled, auditable data room access is essential.",
+          "use_with": "PJT Partners M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "perella-weinberg",
+      "name": "Perella Weinberg",
+      "ticker": "PWP",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Strategic Advisory"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "perella-weinberg-tp1",
+          "text": "Perella Weinberg focuses on high-stakes advisory and restructuring mandates where controlled, auditable data room access is essential.",
+          "use_with": "Perella Weinberg M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "guggenheim-securities",
+      "name": "Guggenheim Securities",
+      "ticker": "N/A",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Strategic Advisory"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "guggenheim-securities-tp1",
+          "text": "Guggenheim Securities focuses on high-stakes advisory and restructuring mandates where controlled, auditable data room access is essential.",
+          "use_with": "Guggenheim Securities M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "greenhill-and-co",
+      "name": "Greenhill & Co",
+      "ticker": "N/A",
+      "type": "Elite Boutique",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Restructuring",
+        "Strategic Advisory"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "greenhill-and-co-tp1",
+          "text": "Greenhill & Co focuses on high-stakes advisory and restructuring mandates where controlled, auditable data room access is essential.",
+          "use_with": "Greenhill & Co M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "houlihan-lokey",
+      "name": "Houlihan Lokey",
+      "ticker": "HLI",
+      "type": "Middle Market",
+      "hq": "Los Angeles, CA",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "houlihan-lokey-tp1",
+          "text": "Houlihan Lokey runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Houlihan Lokey M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "jefferies",
+      "name": "Jefferies",
+      "ticker": "JEF",
+      "type": "Middle Market",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "jefferies-tp1",
+          "text": "Jefferies runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Jefferies M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "william-blair",
+      "name": "William Blair",
+      "ticker": "N/A",
+      "type": "Middle Market",
+      "hq": "Chicago, IL",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "william-blair-tp1",
+          "text": "William Blair runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "William Blair M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "lincoln-international",
+      "name": "Lincoln International",
+      "ticker": "N/A",
+      "type": "Middle Market",
+      "hq": "Chicago, IL",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "lincoln-international-tp1",
+          "text": "Lincoln International runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Lincoln International M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "harris-williams",
+      "name": "Harris Williams",
+      "ticker": "N/A",
+      "type": "Middle Market",
+      "hq": "Richmond, VA",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "harris-williams-tp1",
+          "text": "Harris Williams runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Harris Williams M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "baird",
+      "name": "Baird",
+      "ticker": "N/A",
+      "type": "Middle Market",
+      "hq": "Milwaukee, WI",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "baird-tp1",
+          "text": "Baird runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Baird M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "piper-sandler",
+      "name": "Piper Sandler",
+      "ticker": "PIPR",
+      "type": "Middle Market",
+      "hq": "Minneapolis, MN",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "piper-sandler-tp1",
+          "text": "Piper Sandler runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Piper Sandler M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "raymond-james",
+      "name": "Raymond James",
+      "ticker": "RJF",
+      "type": "Middle Market",
+      "hq": "St. Petersburg, FL",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "raymond-james-tp1",
+          "text": "Raymond James runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Raymond James M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "stifel",
+      "name": "Stifel",
+      "ticker": "SF",
+      "type": "Middle Market",
+      "hq": "St. Louis, MO",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "stifel-tp1",
+          "text": "Stifel runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "Stifel M&A advisory and coverage teams"
+        }
+      ]
+    },
+    {
+      "id": "td-cowen",
+      "name": "TD Cowen",
+      "ticker": "N/A",
+      "type": "Middle Market",
+      "hq": "New York, NY",
+      "coverage_focus": [
+        "M&A Advisory",
+        "Sponsor Coverage",
+        "Capital Markets"
+      ],
+      "news": [],
+      "deals": [],
+      "talking_points": [
+        {
+          "id": "td-cowen-tp1",
+          "text": "TD Cowen runs a high volume of PE-sponsored sell-side processes — sponsor clients expect fast, clean, repeatable data room setup.",
+          "use_with": "TD Cowen M&A advisory and coverage teams"
+        }
+      ]
+    }
+  ]
+}
